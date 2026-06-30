@@ -1,0 +1,22 @@
+Información del sistema:
+
+El comando "uname -a" muestra información completa del sistema operativo:
+- El nombre del sistema (Linux)
+- El nombre del host
+- La versión del kernel
+- La fecha y hora de compilación del kernel
+- La arquitectura del procesador
+
+El comando "whoami" muestra:
+- El nombre del usuario actualmente logueado en el sistema
+
+Utilidad de conocer esta información:
+
+Es fundamental para los administradores de servidores porque permite:
+- Identificar la versión del sistema operativo y kernel instalado
+- Determinar la arquitectura del sistema (32 o 64 bits)
+- Verificar el usuario que está ejecutando comandos
+- Detectar problemas de compatibilidad
+- Planificar actualizaciones y parches de seguridad
+- Auditar qué usuario realizó determinadas acciones en el sistema
+- Solucionar problemas de permisos y acceso
